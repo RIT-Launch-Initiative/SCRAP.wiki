@@ -6,7 +6,7 @@ SCRAP, the System for Controlling and Recording Airbrake Performance, is an SRAD
 
 [COTS Monitoring](https://github.com/RIT-Launch-Initiative/SCRAP/wiki/COTS-Monitoring) - Specifcs on one of SCRAP's novel systems, for monitoring COTS flight systems. 
 
-Detailed Design Notes - The theory behind the hardware design of SCRAP, along with detailed information regarding its implementation
+[Detailed Design Notes](https://github.com/RIT-Launch-Initiative/SCRAP/wiki/Detailed-Design-Notes) - The theory behind the hardware design of SCRAP, along with detailed information regarding its implementation
 
 Operation - How to use and integrate SCRAP into a payload.
 
