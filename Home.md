@@ -12,7 +12,7 @@ Operation - How to use and integrate SCRAP into a payload.
 
 Software - How the code that runs SCRAP works, and explanations/justifications for how it is written.
 
-Summary - An executive overview of what SCRAP is and what it is intended to do.
+[Summary](https://github.com/RIT-Launch-Initiative/SCRAP/wiki/Summary) - An executive overview of what SCRAP is and what it is intended to do.
 
 
 ## License
